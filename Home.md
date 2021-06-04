@@ -41,23 +41,23 @@ Algorithm of c++.
 7. stop.
 ### (b) Count the number of basic operations in your algorithm. Explain and show all your work (Do similar to what we had for linear search in the video lectures). Write the function f(n) expressing the time complexity of your algorithm correspondingly.
 - following is the c++ code for this operation
-int sum(int arr[], int n) ----> c1
-{
+### int sum(int arr[], int n) ----> c1
+### {
     int sum = 0;------> c2 
     for (int i = 0 (c3); i < n (c4); i++ (c5))
     sum += arr[i];---->c6
     return sum;---->c7
-}
-cost.       Times
-c1.          1
-c2.          1
-c3.          1
-c4.          n+1
-c5.          n
-c6.          n
-c7.          1
-f(n) = (c4+c5+c6)n + c1+c2+c3+c4+c7 = C.n +C'
-here the smaller factor is ignorable as n grows faster so, the worse case complexity is O(n). 
+### }
+- cost.       Times
+- c1.          1
+- c2.          1
+- c3.          1
+- c4.          n+1
+- c5.          n
+- c6.          n
+- c7.          1
+- f(n) = (c4+c5+c6)n + c1+c2+c3+c4+c7 = C.n +C'
+- here the smaller factor is ignorable as n grows faster so, the worse case complexity is O(n). 
 Since, the whole list of integers needs to be added to give a summation of the result so that means it must go through all the numbers which gives both best and worse time complexity of O(n). 
 
    
